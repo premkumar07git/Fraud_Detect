@@ -1,0 +1,31 @@
+# Documentation and local notes
+Documentation/
+old/
+
+# Main app - generated files and local environments
+FraudDetect/backend/venv/
+FraudDetect/backend/.venv/
+FraudDetect/backend/__pycache__/
+FraudDetect/backend/**/*.pyc
+FraudDetect/backend/uploads/
+FraudDetect/backend/scraped_files/
+FraudDetect/backend/.env
+FraudDetect/frontend/node_modules/
+FraudDetect/frontend/dist/
+FraudDetect/frontend/.env
+FraudDetect/frontend/.vite/
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+
+# Learning/demo projects that are not part of the main app
+Tiny Sentiment Analysis - Learning/
+tiny-fake-review-detector/
+
+# Notebook and IDE caches
+**/.ipynb_checkpoints/
+**/.idea/
+.DS_Store
+
+

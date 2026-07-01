@@ -1,0 +1,8 @@
+{
+  "name": "Fake Product Detection System",
+  "short_name": "Fake Detection",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#142F32",
+  "theme_color": "#142F32"
+}
